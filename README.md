@@ -123,7 +123,19 @@ uv run python experiments.py
 
 ## License
 
-MIT
+Greg Baker licenses the material he owns and has authority to license under the
+[Apache License, Version 2.0](LICENSE). See [NOTICE](NOTICE) for attribution.
+Portions of `test1.py` adapted from Qiskit Aer retain their upstream copyright
+and licence. Dependencies and any other third-party material retain their own
+terms.
+
+For provenance records that cite revision
+[`87722f6`](https://github.com/solresol/quantum-padic-linear-regression/tree/87722f6c9cfbb60bd53cdfc893f24b52eecdfe12),
+this Apache-2.0 grant also applies to Greg Baker's contributions in
+`linearA.py`, `quantum_oracle.py` and `test1.py` at that revision.
+Credit those contributions to Greg Baker and retain the separate Qiskit Aer
+attribution for its portions of `test1.py`. This does not change any rights
+already granted on earlier terms.
 
 ## Contributing
 
