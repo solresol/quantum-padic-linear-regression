@@ -1,0 +1,8 @@
+p-adic Linear Regression
+Copyright 2026 Greg Baker, for material he owns and has authority to license.
+
+Portions of test1.py are adapted from the Qiskit Aer Getting Started guide.
+Copyright 2018 IBM and its contributors (Qiskit Aer).
+Those portions remain under the Apache License, Version 2.0.
+Source: https://github.com/Qiskit/qiskit-aer/blob/main/docs/getting_started.rst#simulating-your-first-quantum-program-with-qiskit-aer
+Upstream license: https://github.com/Qiskit/qiskit-aer/blob/main/LICENSE.txt
