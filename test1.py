@@ -1,3 +1,9 @@
+# SPDX-License-Identifier: Apache-2.0
+# Portions adapted from Qiskit Aer's Getting Started example (GHZ circuit
+# and SamplerV2 example). Copyright 2018 IBM and its contributors.
+# This file modifies the upstream example to save a circuit diagram and histogram.
+# See NOTICE for source and licence details.
+
 import qiskit
 from qiskit_aer.primitives import SamplerV2
 from qiskit_aer import AerSimulator
